@@ -1,0 +1,87 @@
+
+.dice-container {
+  min-width: 30rem;
+  max-width: 80rem;
+  background: linear-gradient(135deg, #fdfbfb, #ebedee);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  
+}
+
+
+.dice-container h2 {
+  font-size: 3rem;
+  margin-bottom: 2.5rem;
+  color: #ff4b2b;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+
+.dice {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+
+.die {
+  font-size: 8rem;
+  padding: 1.2rem;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+}
+
+
+.die:nth-child(1) {
+  color: #ff416c; 
+}
+.die:nth-child(2) {
+  color: #36d1dc; 
+}
+
+
+.die-shaking {
+  animation: shaking 0.2s infinite;
+}
+
+@keyframes shaking {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(5deg) scale(1.05); }
+  50% { transform: rotate(0deg) scale(1); }
+  75% { transform: rotate(-5deg) scale(1.05); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+
+
+.dice-container button {
+  padding: 1rem 2.5rem;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+  transition: all 0.3s ease;
+}
+
+.dice-container button:hover {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(255, 65, 108, 0.4);
+}
+
+.dice-container button:disabled {
+  background: linear-gradient(90deg, #bdc3c7, #2c3e50);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
